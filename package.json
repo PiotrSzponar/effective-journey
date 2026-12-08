@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "node index.js"
+    "start": "npm --prefix assignments/node-03-introduction-to-node start --",
+    "setup": "node scripts/assignments.cjs --install",
+    "test": "node scripts/assignments.cjs test",
+    "assignments": "node scripts/assignments.cjs"
   }
 }
